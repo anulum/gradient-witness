@@ -1,12 +1,19 @@
 {
-  "title": "GRADIENT-WITNESS",
-  "description": "Verify gradient components and uncertainty against independently identified oracles, parameters and execution profiles.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for an independent tool that certifies reported gradients of quantum and classical programs against reference derivatives within tolerances from a declared error model. No engine or record schema is released.",
+  "keywords": [
+    "gradient verification",
+    "parameter shift",
+    "automatic differentiation",
+    "quantum machine learning"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "Gradient Witness",
   "upload_type": "software"
 }

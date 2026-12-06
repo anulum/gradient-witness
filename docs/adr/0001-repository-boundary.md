@@ -5,14 +5,41 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-GRADIENT-WITNESS — repository construction preview
+GRADIENT-WITNESS — repository foundation
 -->
-# Repository boundary
 
-Status: proposed construction profile.
+# Decision: keep independent gradient certification in Gradient Witness
 
-Verify gradient components and uncertainty against independently identified oracles, parameters and execution profiles.
+## Context
 
-Plan and run a gradient comparison against the proper oracle, component ordering and uncertainty at fixed seeds/shot budgets.
+Gradients are usually trusted because two implementations agree, which can hide a shared mistake. An independent tool with reference derivatives and a declared error model turns agreement into a measured, bounded comparison.
 
-Acceptance requires this independent check: Supply a mismatched parameter map and a missing framework. A LIVE claim additionally requires the original hardware campaign and approval.
+## Decision
+
+**What Gradient Witness owns:**
+- certificate;
+- program identity;
+- reference derivative;
+- error model;
+- unsuitable scenario.
+
+**What it imports:** none from the group's other repositories; it reads their public records by digest.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| automatic differentiation | SCPN QC AD |
+| quantum nodes and framework bindings | SCPN QC QNode |
+| hardware execution | SCPN QC HAL |
+
+## Consequences
+
+**What can be qualified now:** repository governance and validation tooling, before domain code exists.
+
+**What it cannot qualify:** unimplemented schemas, checks or records.
+
+**Architectural consequences:**
+- Tolerances come from a declared error model.
+- Unsuitable scenarios are registered with their reasons.
+- A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
