@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for an independent tool that certifies reported gradients of quantum and classical programs against reference derivatives within tolerances from a declared error model. No engine or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981610",
   "issueTracker": "https://github.com/anulum/gradient-witness/issues",
   "keywords": [
     "gradient verification",
