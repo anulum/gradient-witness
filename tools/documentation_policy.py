@@ -20,7 +20,7 @@ MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
     "mkdocs.yml": "a6cc8d13a2e80fa4128513373748d8e2a2e7a5890ae84a6dda11ff43fc72ac00",
     "tools/documentation_hooks.py": "b2ac9fd087162564a68a8d61ee37bae0f1b6a074ee65746bc9399952bb157330",
-    "CITATION.cff": "03abfd24e30b443931761c24641d6e3b4422e23a249ed2322714e0ccb307d6c1",
+    "CITATION.cff": "eb274a0fdde111e9c5687937045030640598813ec41e4ae8db5a08433f9322f3",
     ".zenodo.json": "e047e5188cf697ba455c9b55ec175800a719a3d918cbca47de28bd25390ccf46",
 }
 ROOT_DOCUMENTS = frozenset(
