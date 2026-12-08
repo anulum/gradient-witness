@@ -33,6 +33,7 @@ Gradient Witness is part of the **SCPN Quantum Computing Systems** group (SCPN-Q
 There is no certify or compare command, no registered record format, and no gradient certificate or reference derivative.
 
 **What does not exist yet:**
+
 - a reference derivative engine or its CI;
 - a certificate or error-model record;
 - a register of unsuitable scenarios;
@@ -61,6 +62,7 @@ There is no certify or compare command, no registered record format, and no grad
 **Downstream:** library and command-line users, and the Studio typed-document viewer, read its certificates by digest.
 
 **Explicit non-claims and operating boundaries:**
+
 - A mismatched parameter map or a missing framework is refused.
 - A live hardware claim additionally needs its original hardware campaign and approval.
 - It is independent of what it checks: it never imports another repository's internals and reads only public records and releases, by digest.
@@ -68,6 +70,7 @@ There is no certify or compare command, no registered record format, and no grad
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -90,6 +93,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a gradient certificate, a reference derivative or an error model.
@@ -115,6 +119,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

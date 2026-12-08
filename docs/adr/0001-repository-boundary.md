@@ -17,6 +17,7 @@ Gradients are usually trusted because two implementations agree, which can hide 
 ## Decision
 
 **What Gradient Witness owns:**
+
 - certificate;
 - program identity;
 - reference derivative;
@@ -40,6 +41,7 @@ Gradients are usually trusted because two implementations agree, which can hide 
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Tolerances come from a declared error model.
 - Unsuitable scenarios are registered with their reasons.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

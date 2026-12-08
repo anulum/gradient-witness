@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - programs and parameter maps;
 - reported gradients;
 - framework and backend settings.
 
 They grant no authority to:
+
 - choose a tolerance after seeing the result;
 - reuse the implementation under check as its reference;
 - certify a live claim without its campaign.
