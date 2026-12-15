@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# GRADIENT-WITNESS — repository facts of the shared foundation tools
+
+[repository]
+name = "GRADIENT-WITNESS"
+scope = "local_scaffold"
+code_paths = ["tools", "tests"]
+
+[schedule]
+scorecard_cron = "13 3 * * 1"
+
+[pins]
+"dependency-provenance.json" = "c9e3b08e0f8d6ad5d5873c91eddd5567fb5b0280365f742557fc69d8dca87133"
+"native-tool-provenance.json" = "752e90cdd7c1e515c1725c76c0f08698aaadfa3efa64a7f7d048b27ef61a7701"
+"workflow-provenance.json" = "b89e73cbbf7b15e6816a76445309a1f4563ba97acce1f9925cf1bcab8d45efa1"
+
+[sizes]
+"native-tool-provenance.json" = 8251
