@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "GRADIENT-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "5f13ff35efaef5ae79e51d7291cc30f89a37a3d743f4fdf8680e682c6f0626a5",
+    "development_lock_sha256": "cff2aa56c2825b9dd7a526ba0eed6c5b7d3a41ef624c76c320a65d265d9b80d8",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
