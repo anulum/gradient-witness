@@ -22,7 +22,7 @@ REPOSITORY_NAME = "GRADIENT-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/gradient-witness"
-LOCK_SHA256 = "94cefdd5ddec29366b3035c0eddca8dc5a44d571b1dfc454df4075e2470de487"
+LOCK_SHA256 = "39bc605977e9de0d8e8079413913b16a847082ba12d556749bafe5e9a16b89e4"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
